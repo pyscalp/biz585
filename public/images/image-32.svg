@@ -1,0 +1,7 @@
+<!-- public/images/uniform6.svg -->
+<svg width="400" height="300" viewBox="0 0 400 300" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="400" height="300" fill="#E0F2F7"/>
+<path d="M50 150C50 83.7258 103.726 30 170 30C236.274 30 290 83.7258 290 150C290 216.274 236.274 270 170 270C103.726 270 50 216.274 50 150Z" fill="#166534"/>
+<rect x="200" y="100" width="150" height="100" fill="#CA8A04"/>
+<text x="200" y="200" font-family="Arial" font-size="30" fill="white" text-anchor="middle">Uniform F</text>
+</svg>

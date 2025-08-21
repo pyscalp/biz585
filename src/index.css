@@ -1,0 +1,13 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Custom styles for active NavLink */
+.nav-link-active {
+  @apply text-secondary font-semibold border-b-2 border-secondary;
+}
+
+/* Custom styles for hero gradient */
+.hero-gradient {
+  background: linear-gradient(to bottom right, #166534, #3B82F6); /* primary to accent */
+}
